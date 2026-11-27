@@ -18,6 +18,10 @@ The project is intended to become open source. The launcher source code and its 
 
 The public release channel is being prepared. No approved public APK has been published yet.
 
+## Standalone preset downloads
+
+A separate asset collection is planned for people who want to use the launcher's wallpapers, icons, ringtones and notification sounds without installing the app. Approved files will be available as ordinary image and audio files in a standalone ZIP, with source and license information. No asset pack has been published yet. Original game extractions and other third-party material will only be redistributed if the relevant permissions allow it. Asset packs will be kept separate from the Android update channel.
+
 ## Android compatibility
 
 The current development build supports Android 8.0 (API 26) and newer and targets Android 15 (API 35). The launcher is designed for a range of manufacturers, display densities, screen sizes and aspect ratios. Compatibility on every phone, foldable, tablet and newer Android version has not yet been verified; system gestures, permissions and battery restrictions may vary by manufacturer. Please report device-specific problems using the issue tracker.
