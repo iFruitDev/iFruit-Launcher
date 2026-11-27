@@ -18,6 +18,10 @@ The project is intended to become open source. The launcher source code and its 
 
 The public release channel is being prepared. No approved public APK has been published yet.
 
+## Android compatibility
+
+The current development build supports Android 8.0 (API 26) and newer and targets Android 15 (API 35). The launcher is designed for a range of manufacturers, display densities, screen sizes and aspect ratios. Compatibility on every phone, foldable, tablet and newer Android version has not yet been verified; system gestures, permissions and battery restrictions may vary by manufacturer. Please report device-specific problems using the issue tracker.
+
 ## Installation and updates
 
 Once releases are available, download the approved APK from the Releases page. Android will ask you to confirm installation. Future updates must use the same application ID and a compatible signing certificate. Back up your settings before changing from an experimental build to a public release.
