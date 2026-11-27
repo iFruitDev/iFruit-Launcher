@@ -2,38 +2,69 @@
 
 An independently developed, GTA V-inspired Android launcher with customizable phone interfaces, themes, icons, animations and an optional keyboard.
 
-**Development model:** AI-assisted development · Planned open-source release
+**Release status: In development — the first public beta is being prepared. No approved public APK is available yet.**
 
-## AI development disclosure
+## Download
 
-This project is developed with substantial assistance from ChatGPT, including AI-generated and AI-assisted code, interface design, documentation and troubleshooting. Development is directed by the project maintainer, with human testing and feedback. AI assistance does not guarantee that the software is free of bugs or security issues.
+**[Go to Downloads & Releases](https://github.com/iFruitDev/iFruit-Launcher/releases)**
 
-## Open-source plans
+Once the first public beta is published, you will only need **one APK** to install the launcher. You will not need to download the source code, build tools or update metadata.
 
-The project is intended to become open source. The launcher source code and its open-source license have not yet been published. This repository currently serves as the public distribution and feedback hub. Once the source and license are available, they will be linked here. Third-party proprietary game assets are not covered by the planned launcher code license and will not be included in the open-source distribution without appropriate permission.
+| File | Required? | What it does |
+| --- | --- | --- |
+| Launcher `.apk` | **Yes — choose one APK** | Installs the launcher, including its optional built-in keyboard. |
+| Standalone theme / asset pack `.zip` | No — planned | Optional images and sounds for separate use. |
+| `latest.json` (if included) | No | Metadata read by the in-app updater. |
+| Checksums (if included) | No | For manually verifying downloads. |
+| Source code (zip / tar.gz) | No | GitHub-generated repository archives; not Android installers. |
+ 
+This table describes the planned release layout, not files currently available to download.
 
-## Downloads
+**Quick links:** [Installation](#installation) · [Updates](#updates) · [Compatibility](#compatibility) · [Optional downloads](#optional-downloads) · [Report a problem](https://github.com/iFruitDev/iFruit-Launcher/issues)
 
-[View releases and changelogs](https://github.com/iFruitDev/iFruit-Launcher/releases)
+## Installation
 
-The public release channel is being prepared. No approved public APK has been published yet.
+When the public APK is available:
 
-## Standalone preset downloads
+1. On your Android phone, open the [Releases page](https://github.com/iFruitDev/iFruit-Launcher/releases).
+2. Open the desired published release, expand **Assets** and download its launcher APK. Do not download the source code ZIP.
+3. Open the downloaded APK. If Android requests permission to install unknown apps, allow it for the browser or file manager you are using. You can revoke that permission afterward.
+4. Confirm installation, then open iFruit Launcher.
+5. To use it as your home screen, select iFruit Launcher in Android's default Home app settings.
+6. If you want the optional keyboard, enable and select it in Android's keyboard settings.
 
-A separate asset collection is planned for people who want to use the launcher's wallpapers, icons, ringtones and notification sounds without installing the app. Approved files will be available as ordinary image and audio files in a standalone ZIP, with source and license information. No asset pack has been published yet. Original game extractions and other third-party material will only be redistributed if the relevant permissions allow it. Asset packs will be kept separate from the Android update channel.
+No PC, USB cable, Android Studio, GitHub account or separate keyboard APK is required for a normal public installation.
 
-## Android compatibility
+## Updates
 
-The current development build supports Android 8.0 (API 26) and newer and targets Android 15 (API 35). The launcher is designed for a range of manufacturers, display densities, screen sizes and aspect ratios. Compatibility on every phone, foldable, tablet and newer Android version has not yet been verified; system gestures, permissions and battery restrictions may vary by manufacturer. Please report device-specific problems using the issue tracker.
+The in-app GitHub update channel is in development. Until wireless updates are verified, use the official [Releases page](https://github.com/iFruitDev/iFruit-Launcher/releases) for published APKs.
 
-## Installation and updates
+Install newer compatible APKs over the existing app rather than uninstalling. Android requires the same application ID and a compatible signing certificate. Export your settings before switching from an experimental build or a differently signed APK; uninstalling can delete app data.
 
-Once releases are available, download the approved APK from the Releases page. Android will ask you to confirm installation. Future updates must use the same application ID and a compatible signing certificate. Back up your settings before changing from an experimental build to a public release.
+## Compatibility
+
+- Android 8.0 (API 26) or newer; the current development build targets Android 15 (API 35).
+- Designed for a range of manufacturers, display densities and screen sizes.
+- Compatibility with every device, foldable, tablet and newer Android version has not yet been verified. System gestures, permissions and battery restrictions can vary.
+
+## Optional downloads
+
+A standalone collection of approved wallpapers, icons, ringtones and notification sounds is planned for people who want to use them without installing the launcher. No public asset pack is available yet. These downloads will be clearly marked optional, separate from the app update channel, and accompanied by source and license information. Original game extractions and other third-party material will only be redistributed if the relevant permissions allow it.
 
 ## Report a problem
 
-[Open an issue](https://github.com/iFruitDev/iFruit-Launcher/issues) with your launcher version, Android version, device model and steps to reproduce. Remove any private messages, personal information or account details from screenshots and logs.
+[Open an issue](https://github.com/iFruitDev/iFruit-Launcher/issues) with the launcher version, Android version, device model and steps to reproduce. Remove private messages, account details and other personal information from logs and screenshots.
+
+## For developers
+
+**Development model:** AI-assisted development · Planned open-source release
+
+The project is intended to become open source. The launcher source code and its open-source license have not yet been published; this repository currently serves as the public distribution and feedback hub. GitHub's automatically generated repository ZIP and tar.gz files are not currently the Android Studio project. Source and license links will be added when available. Third-party proprietary assets are not covered by the planned code license and will not be included in the open-source distribution without appropriate permission.
+
+### AI development disclosure
+
+This project is developed with substantial assistance from ChatGPT, including AI-generated and AI-assisted code, interface design, documentation and troubleshooting. Development is directed by the project maintainer, with human testing and feedback. AI assistance does not guarantee that the software is free of bugs or security issues.
 
 ## About this project
 
-This repository is currently intended for public releases, release notes and feedback. iFruit Launcher is an unofficial fan project and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Third-party names and artwork belong to their respective owners.
+iFruit Launcher is an unofficial fan project and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Third-party names and artwork belong to their respective owners.
