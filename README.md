@@ -2,6 +2,16 @@
 
 An independently developed, GTA V-inspired Android launcher with customizable phone interfaces, themes, icons, animations and an optional keyboard.
 
+**Development model:** AI-assisted development · Planned open-source release
+
+## AI development disclosure
+
+This project is developed with substantial assistance from ChatGPT, including AI-generated and AI-assisted code, interface design, documentation and troubleshooting. Development is directed by the project maintainer, with human testing and feedback. AI assistance does not guarantee that the software is free of bugs or security issues.
+
+## Open-source plans
+
+The project is intended to become open source. The launcher source code and its open-source license have not yet been published. This repository currently serves as the public distribution and feedback hub. Once the source and license are available, they will be linked here. Third-party proprietary game assets are not covered by the planned launcher code license and will not be included in the open-source distribution without appropriate permission.
+
 ## Downloads
 
 [View releases and changelogs](https://github.com/iFruitDev/iFruit-Launcher/releases)
@@ -18,4 +28,4 @@ Once releases are available, download the approved APK from the Releases page. A
 
 ## About this project
 
-This repository is intended for public releases, release notes and feedback, not the private launcher source or extracted game asset packs. iFruit Launcher is an unofficial fan project and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Third-party names and artwork belong to their respective owners.
+This repository is currently intended for public releases, release notes and feedback. iFruit Launcher is an unofficial fan project and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Third-party names and artwork belong to their respective owners.
