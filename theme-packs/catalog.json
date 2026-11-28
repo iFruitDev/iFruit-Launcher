@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "title": "Original importer demo (camera and click sound)",
+      "url": "https://github.com/iFruitDev/iFruit-Launcher/releases/download/theme-demo-1/original-importer-demo.zip",
+      "sha256": "15519eec1314a45a8a3272c1b88c8b82eacf391f9668d12feb03f5bb9baf9725",
+      "size": 6776
+    }
+  ]
+}
