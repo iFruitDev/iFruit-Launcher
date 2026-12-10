@@ -2,13 +2,13 @@
 
 An independently developed, GTA V-inspired Android launcher with customizable phone interfaces, themes, icons, animations and an optional keyboard.
 
-**Release status: In development — the first public beta is being prepared. No approved public APK is available yet.**
+**Release status: Public beta — see Releases for available APKs.**
 
 ## Download
 
 **[Go to Downloads & Releases](https://github.com/iFruitDev/iFruit-Launcher/releases)**
 
-Once the first public beta is published, you will only need **one APK** to install the launcher. You will not need to download the source code, build tools or update metadata.
+You only need **one APK** to install the launcher. You will not need to download the source code, build tools or update metadata.
 
 | File | Required? | What it does |
 | --- | --- | --- |
@@ -18,13 +18,11 @@ Once the first public beta is published, you will only need **one APK** to insta
 | Checksums (if included) | No | For manually verifying downloads. |
 | Source code (zip / tar.gz) | No | GitHub-generated repository archives; not Android installers. |
  
-This table describes the planned release layout, not files currently available to download.
+Available files may vary by release.
 
-**Quick links:** [Installation](#installation) · [Updates](#updates) · [Compatibility](#compatibility) · [Optional downloads](#optional-downloads) · [Report a problem](https://github.com/iFruitDev/iFruit-Launcher/issues)
+**Quick links:** [Installation](#installation) · [Installation help](#having-trouble-installing) · [Updates](#updates) · [Compatibility](#compatibility) · [Optional downloads](#optional-downloads) · [Report a problem](https://github.com/iFruitDev/iFruit-Launcher/issues)
 
 ## Installation
-
-When the public APK is available:
 
 1. On your Android phone, open the [Releases page](https://github.com/iFruitDev/iFruit-Launcher/releases).
 2. Open the desired published release, expand **Assets** and download its launcher APK. Do not download the source code ZIP.
@@ -34,6 +32,25 @@ When the public APK is available:
 6. If you want the optional keyboard, enable and select it in Android's keyboard settings.
 
 No PC, USB cable, Android Studio, GitHub account or separate keyboard APK is required for a normal public installation.
+
+### Having trouble installing?
+
+> [!IMPORTANT]
+> If the APK downloads successfully but will not install, Android's installation permissions may be blocking it. Only download the launcher APK from the official [Releases page](https://github.com/iFruitDev/iFruit-Launcher/releases).
+
+1. Open your phone's **Files / File Manager** app and find the APK in **Downloads**.
+2. Tap the APK. If prompted to allow installation from this source, review the permission and grant it only to the app you are using, if you trust the download and are authorized to install it.
+3. Return to the APK and tap **Install**. Revoke the temporary installation permission afterward.
+
+| Phone | Where to check |
+| --- | --- |
+| Samsung Galaxy | Search Settings for **Install unknown apps**. If Auto Blocker is preventing installation, see [Samsung's official Auto Blocker guidance](https://www.samsung.com/us/support/answer/ANS10003636/). |
+| Realme (UI 3.0 / 4.0) | Settings → Password & Security → System security → Installation sources. Select the file manager you are using. [Realme support](https://www.realme.com/in/support/kw/doc/2042391). |
+| Other Android phones | Search Settings for **Install unknown apps** or **Installation sources**. [Android support](https://support.google.com/android/answer/9457058). |
+
+Settings names vary by device and Android version. Keep Google Play Protect enabled, do not ignore malware warnings, and do not bypass parental, school or work device restrictions. If you change a security setting on your own device, restore it afterward.
+
+**Still not installing?** Make sure the download is a complete `.apk` file, not a ZIP. Try downloading it again from Releases. If it still fails, [report the problem](https://github.com/iFruitDev/iFruit-Launcher/issues) with your phone model, Android version, launcher version and exact installation error (or a screenshot with personal information removed). Do not uninstall an existing copy before backing up your settings.
 
 ## Updates
 
